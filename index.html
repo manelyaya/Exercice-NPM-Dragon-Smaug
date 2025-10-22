@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./node_modules/@jfcmontmorency/dragon-smaug/dist/dragon-smaug.css">
+    <script src="./node_modules/@jfcmontmorency/dragon-smaug/dist/dragon-smaug.umd.js"></script>
+</head>
+<body>
+
+    <h1>Dragon Smaug</h1>
+<p>Flèches ou WASD pour bouger</p>
+<div id="game"></div>
+
+<script> const game = DragonSmaug.mount('#game', {
+    cols: 16,
+    rows: 8,
+    speedMs: 140,
+    onGameOver(score) { console.log("Score final:", score); }
+});
+game.start();</script>
+
+</body>
+</html>
